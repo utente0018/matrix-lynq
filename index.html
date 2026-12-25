@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Abitudini, task, diario, obiettivi e frasi motivazionali.">
+<title>Matrix Lynq</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Matrix Lynq">
+<link rel="stylesheet" href="styles.css?v=3.0">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#/home" aria-label="Matrix Lynq, home">
+      <span class="brand-mark" aria-hidden="true"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+      <span class="brand-name">Matrix Lynq</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sezioni"></nav>
+    <a class="side-foot" href="#/serie">
+      <div class="k">Serie attuale</div>
+      <div class="v" id="sideStreak">0<span>giorni</span></div>
+    </a>
+  </aside>
+  <main id="main" tabindex="-1">
+    <noscript><p class="noscript">Matrix Lynq ha bisogno di JavaScript per funzionare. Attivalo nel browser e ricarica la pagina.</p></noscript>
+  </main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Sezioni"></nav>
+<button type="button" class="fab" id="fab" data-act="fab" aria-label="Aggiungi: task, diario, umore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<script src="quotes.js?v=3.0"></script>
+<script src="gatto.js?v=3.0"></script>
+<script src="video.js?v=3.0"></script>
+<script src="conf.js?v=3.0"></script>
+<script src="nuvola.js?v=3.0"></script>
+<script src="misura.js?v=3.0"></script>
+<script src="app.js?v=3.0"></script>
+</body>
+</html>
