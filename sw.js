@@ -1,6 +1,6 @@
 /* Matrix Lynq — service worker: fa funzionare l'app anche senza internet.
    Quando cambi la versione in index.html, cambia anche VERSION qui sotto. */
-const VERSION = '3.0';
+const VERSION = '3.0.1';
 const CACHE = 'matrixlynq-' + VERSION;
 const FONTS = 'matrixlynq-fonts';
 const SHELL = [
